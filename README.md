@@ -1,1 +1,3 @@
-# Mobile-App-Development-Capstone-Project
+
+# Assessment App (Expo + React Native)
+... See README in previous message ...
